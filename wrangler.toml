@@ -1,0 +1,11 @@
+name = "alfredobot"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "alfredobot-db"
+database_id = "311e8788-d7cb-4e0a-b5cf-a1d1262c72c0"
+
+[triggers]
+crons = ["* * * * *"]
